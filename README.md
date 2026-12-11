@@ -1,8 +1,8 @@
 # KitSandbox
 
 A Paper plugin for nine personal inventory kits and temporary kit sharing on sandbox PvP servers.
-
-[![Download KitSandbox on Modrinth](https://img.shields.io/badge/-Download%20KitSandbox%20on%20Modrinth-00AF5C)](https://modrinth.com)
+              
+[![Download KitSandbox on Modrinth](https://img.shields.io/badge/-Download%20KitSandbox%20on%20Modrinth-000000?logo=modrinth&logoColor=00AF5C)](https://modrinth.com/plugin/kitsandbox)
 
 
 
