@@ -6,7 +6,7 @@ A Paper plugin for nine personal inventory kits and temporary kit sharing on san
 
 - Java 21
 - Maven 3.9 or newer
-- Paper 1.21.4
+- Paper/Purpur 1.21.4 or higher
 
 ## Build
 
