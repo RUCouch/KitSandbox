@@ -2,7 +2,8 @@
 
 A Paper plugin for nine personal inventory kits and temporary kit sharing on sandbox PvP servers.
 
-[![Download KitSandbox on Modrinth]([https://shields.io](https://img.shields.io/badge/Download%20KitSandbox%20on%20Modrinth-00AF5C))](https://modrinth.com/plugin/kitsandbox)
+[![Download KitSandbox on Modrinth](https://img.shields.io/badge/-Download%20KitSandbox%20on%20Modrinth-00AF5C)](https://modrinth.com)
+
 
 
 ## Requirements
