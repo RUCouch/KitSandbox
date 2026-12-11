@@ -2,6 +2,9 @@
 
 A Paper plugin for nine personal inventory kits and temporary kit sharing on sandbox PvP servers.
 
+[![Available on Modrinth](https://shields.io)](https://modrinth.com/plugin/kitsandbox)
+
+
 ## Requirements
 
 - Java 21
